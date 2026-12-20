@@ -1,0 +1,8 @@
+Project: Infrastructure Migration
+
+Phase 1: Planning
+Phase 2: Development
+Phase 3: Testing
+Phase 4: Deployment
+
+Status: In Progress
